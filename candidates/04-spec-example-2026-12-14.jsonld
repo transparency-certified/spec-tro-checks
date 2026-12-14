@@ -1,0 +1,179 @@
+{
+    "@context": {
+        "rdf":    "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "rdfs":   "http://www.w3.org/2000/01/rdf-schema#",
+        "trov":   "https://w3id.org/trace/trov/0.1#",
+        "schema": "https://schema.org/",
+        "@base":  "https://transparency-certified.github.io/trace-specification/example-trs/tro/3f2a9c/"
+    },
+    "@graph": [
+        {
+            "@id": "tro",
+            "@type": "trov:TransparentResearchObject",
+
+            "trov:vocabularyVersion": "0.1",
+            "trov:signingMechanism": { "@id": "trov:GPGSigning" },
+
+            "schema:name": "Example analysis TRO",
+            "schema:description": "TRO from an analysis reading a data file and a script, producing one output",
+            "schema:dateCreated": "2024-06-15T14:30:00Z",
+
+            "trov:wasAssembledBy": {
+                "@id": "https://transparency-certified.github.io/trace-specification/example-trs/",
+                "@type": ["trov:TrustedResearchSystem", "schema:Organization"],
+                "schema:name": "Example TRS",
+                "schema:description": "A TRS that enforces Internet isolation",
+                "trov:publicKey": "-----BEGIN PGP PUBLIC KEY BLOCK-----\n...\n-----END PGP PUBLIC KEY BLOCK-----\n",
+                "trov:hasCapability": [
+                    {
+                        "@id": "https://transparency-certified.github.io/trace-specification/example-trs/capability/internet-isolation",
+                        "@type": "trov:CanProvideInternetIsolation"
+                    }
+                ]
+            },
+
+            "trov:createdWith": {
+                "@id": "created-with",
+                "@type": "schema:SoftwareApplication",
+                "schema:name": "Example TRO writer",
+                "schema:softwareVersion": "1.0",
+                "schema:url": "https://transparency-certified.github.io/trace-specification/example-trs/software/"
+            },
+
+            "trov:wasTimestampedBy": {
+                "@id": "tsa",
+                "@type": "trov:TimeStampingAuthority",
+                "trov:publicKey": "-----BEGIN PUBLIC KEY-----\n...\n-----END PUBLIC KEY-----\n"
+            },
+
+            "trov:hasComposition": {
+                "@id": "composition/1",
+                "@type": "trov:ArtifactComposition",
+                "trov:hasFingerprint": {
+                    "@id": "fingerprint",
+                    "@type": "trov:CompositionFingerprint",
+                    "trov:hash": {
+                        "@id": "fingerprint/hash/0",
+                        "trov:hashAlgorithm": "sha256",
+                        "trov:hashValue": "dd98ec1402795231d1ed39dc64336f9771411aaff6e916e3bd6f5107bf28d474"
+                    }
+                },
+                "trov:hasArtifact": [
+                    {
+                        "@id": "composition/1/artifact/0",
+                        "@type": "trov:ResearchArtifact",
+                        "trov:hash": {
+                            "@id": "composition/1/artifact/0/hash/0",
+                            "trov:hashAlgorithm": "sha256",
+                            "trov:hashValue": "d0c804c3db78dbfa3d9a9206c5140f692c5f6735d2ed1f325d817a4e3bce713c"
+                        },
+                        "trov:mimeType": "text/csv"
+                    },
+                    {
+                        "@id": "composition/1/artifact/1",
+                        "@type": "trov:ResearchArtifact",
+                        "trov:hash": {
+                            "@id": "composition/1/artifact/1/hash/0",
+                            "trov:hashAlgorithm": "sha256",
+                            "trov:hashValue": "068eeb145bad28caf162afe17344cbfa8d302036f9d275a3a10c36a49aca696a"
+                        },
+                        "trov:mimeType": "application/x-python"
+                    },
+                    {
+                        "@id": "composition/1/artifact/2",
+                        "@type": "trov:ResearchArtifact",
+                        "trov:hash": {
+                            "@id": "composition/1/artifact/2/hash/0",
+                            "trov:hashAlgorithm": "sha256",
+                            "trov:hashValue": "fb986b83d00a50a45a52c8313d8e9f4b9963ca1cb979a18830bc8770c7106516"
+                        },
+                        "trov:mimeType": "text/csv"
+                    }
+                ]
+            },
+
+            "trov:hasArrangement": [
+                {
+                    "@id": "arrangement/0",
+                    "@type": "trov:ArtifactArrangement",
+                    "rdfs:comment": "Artifacts before execution",
+                    "trov:hasArtifactLocation": [
+                        {
+                            "@id": "arrangement/0/location/0",
+                            "@type": "trov:ArtifactLocation",
+                            "trov:artifact": { "@id": "composition/1/artifact/0" },
+                            "trov:path": "data/input.csv"
+                        },
+                        {
+                            "@id": "arrangement/0/location/1",
+                            "@type": "trov:ArtifactLocation",
+                            "trov:artifact": { "@id": "composition/1/artifact/1" },
+                            "trov:path": "scripts/analyze.py"
+                        }
+                    ]
+                },
+                {
+                    "@id": "arrangement/1",
+                    "@type": "trov:ArtifactArrangement",
+                    "rdfs:comment": "Artifacts after execution",
+                    "trov:hasArtifactLocation": [
+                        {
+                            "@id": "arrangement/1/location/0",
+                            "@type": "trov:ArtifactLocation",
+                            "trov:artifact": { "@id": "composition/1/artifact/0" },
+                            "trov:path": "data/input.csv"
+                        },
+                        {
+                            "@id": "arrangement/1/location/1",
+                            "@type": "trov:ArtifactLocation",
+                            "trov:artifact": { "@id": "composition/1/artifact/1" },
+                            "trov:path": "scripts/analyze.py"
+                        },
+                        {
+                            "@id": "arrangement/1/location/2",
+                            "@type": "trov:ArtifactLocation",
+                            "trov:artifact": { "@id": "composition/1/artifact/2" },
+                            "trov:path": "results/output.csv"
+                        }
+                    ]
+                }
+            ],
+
+            "trov:hasPerformance": [
+                {
+                    "@id": "trp/0",
+                    "@type": "trov:TrustedResearchPerformance",
+                    "rdfs:comment": "Execution of analysis script",
+                    "trov:wasConductedBy": { "@id": "https://transparency-certified.github.io/trace-specification/example-trs/" },
+                    "trov:startedAtTime": "2024-06-15T14:00:00Z",
+                    "trov:endedAtTime":   "2024-06-15T14:25:00Z",
+                    "trov:accessedArrangement": {
+                        "@id": "trp/0/binding/0",
+                        "@type": "trov:ArrangementBinding",
+                        "trov:arrangement": { "@id": "arrangement/0" }
+                    },
+                    "trov:contributedToArrangement": {
+                        "@id": "trp/0/binding/1",
+                        "@type": "trov:ArrangementBinding",
+                        "trov:arrangement": { "@id": "arrangement/1" }
+                    },
+                    "trov:hasPerformanceAttribute": [
+                        {
+                            "@id": "trp/0/attribute/0",
+                            "@type": "trov:InternetIsolation",
+                            "trov:warrantedBy": { "@id": "https://transparency-certified.github.io/trace-specification/example-trs/capability/internet-isolation" }
+                        }
+                    ]
+                }
+            ],
+
+            "trov:hasAttribute": [
+                {
+                    "@id": "tro/attribute/0",
+                    "@type": "trov:IdentifiesAllInputData",
+                    "trov:warrantedBy": { "@id": "trp/0/attribute/0" }
+                }
+            ]
+        }
+    ]
+}

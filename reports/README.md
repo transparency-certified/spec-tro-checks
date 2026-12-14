@@ -25,7 +25,7 @@ Created with: `tro-utils 0.2.2`
 
 The 2026-04-08 example with an `@base` in its `@context` and a sha256 value in each of the four hash fields. Every value is computed from the artifact's own `@id` for reproducibility's sake only.
 
-This candidate is expected to satisfy `Tier 6 - STANDALONE-TRO` at version `trace-2026-04-19`, and `Tier 6 - STANDALONE-TRO` at version `trace-main`.
+This candidate is expected to satisfy `Tier 6 - STANDALONE-TRO` at version `trace-2026-04-19`.
 
 <table>
 <thead>
@@ -33,7 +33,6 @@ This candidate is expected to satisfy `Tier 6 - STANDALONE-TRO` at version `trac
 </thead>
 <tbody>
 <tr><td><samp>trace&#8209;2026&#8209;04&#8209;19</samp></td><td><samp>Tier&nbsp;6&nbsp;&#8209;&nbsp;STANDALONE&#8209;TRO</samp></td><td>✅&nbsp;met</td><td>✅&nbsp;all&nbsp;met</td><td><a href="02-spec-example-2026-04-08-with-base-and-hashes__to__tier-6__of__trace-2026-04-19.md">02-spec-example-2026-04-08-with-base-and-hashes__to__tier-6__of__trace-2026-04-19.md</a></td></tr>
-<tr><td><samp>trace&#8209;main</samp></td><td><samp>Tier&nbsp;6&nbsp;&#8209;&nbsp;STANDALONE&#8209;TRO</samp></td><td>❌&nbsp;not&nbsp;met</td><td><a href="02-spec-example-2026-04-08-with-base-and-hashes__to__tier-6__of__trace-main.md#diagnostics">❌ 3 unmet</a></td><td><a href="02-spec-example-2026-04-08-with-base-and-hashes__to__tier-6__of__trace-main.md">02-spec-example-2026-04-08-with-base-and-hashes__to__tier-6__of__trace-main.md</a></td></tr>
 </tbody>
 </table>
 
@@ -43,7 +42,7 @@ Created with: `tro-utils 0.2.2`
 
 The preceding candidate with an `@id` on each of its five remaining bare node objects, `trov:createdWith` and the four `trov:hash` nodes, and a time zone, `Z`, on each of its three times.
 
-This candidate is expected to satisfy `Tier 7 - LINKABLE-TRO` at version `trace-2026-04-19`, and `Tier 7 - LINKABLE-TRO` at version `trace-main`.
+This candidate is expected to satisfy `Tier 7 - LINKABLE-TRO` at version `trace-2026-04-19`.
 
 <table>
 <thead>
@@ -51,6 +50,22 @@ This candidate is expected to satisfy `Tier 7 - LINKABLE-TRO` at version `trace-
 </thead>
 <tbody>
 <tr><td><samp>trace&#8209;2026&#8209;04&#8209;19</samp></td><td><samp>Tier&nbsp;7&nbsp;&#8209;&nbsp;LINKABLE&#8209;TRO</samp></td><td>✅&nbsp;met</td><td>✅&nbsp;all&nbsp;met</td><td><a href="03-spec-example-2026-04-08-with-node-ids__to__tier-7__of__trace-2026-04-19.md">03-spec-example-2026-04-08-with-node-ids__to__tier-7__of__trace-2026-04-19.md</a></td></tr>
-<tr><td><samp>trace&#8209;main</samp></td><td><samp>Tier&nbsp;7&nbsp;&#8209;&nbsp;LINKABLE&#8209;TRO</samp></td><td>❌&nbsp;not&nbsp;met</td><td><a href="03-spec-example-2026-04-08-with-node-ids__to__tier-7__of__trace-main.md#diagnostics">❌ 2 unmet</a></td><td><a href="03-spec-example-2026-04-08-with-node-ids__to__tier-7__of__trace-main.md">03-spec-example-2026-04-08-with-node-ids__to__tier-7__of__trace-main.md</a></td></tr>
+</tbody>
+</table>
+
+## `04-spec-example-2026-12-14`
+
+Created with: `Example TRO writer 1.0`
+
+The specification's [Complete Example](https://transparency-certified.github.io/trace-specification/docs/tro-declaration-format#complete-example), copied verbatim on 2026-12-14 from trace-specification 727ec76.
+
+This candidate is expected to satisfy `Tier 8 - LINKABLE-TRO` at version `trace-main`.
+
+<table>
+<thead>
+<tr><th align="left">Target version</th><th align="left">Target tier</th><th align="left">Tier Status</th><th align="left">Expectation Status</th><th align="left">Report</th></tr>
+</thead>
+<tbody>
+<tr><td><samp>trace&#8209;main</samp></td><td><samp>Tier&nbsp;8&nbsp;&#8209;&nbsp;LINKABLE&#8209;TRO</samp></td><td>✅&nbsp;met</td><td>✅&nbsp;all&nbsp;met</td><td><a href="04-spec-example-2026-12-14__to__tier-8__of__trace-main.md">04-spec-example-2026-12-14__to__tier-8__of__trace-main.md</a></td></tr>
 </tbody>
 </table>
