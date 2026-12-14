@@ -14,6 +14,7 @@
             "trov:vocabularyVersion": "0.1",
             "trov:signingMechanism": { "@id": "trov:GPGSigning" },
 
+            "schema:creator": { "@id": "https://transparency-certified.github.io/trace-specification/example-trs/" },
             "schema:name": "Example analysis TRO",
             "schema:description": "TRO from an analysis reading a data file and a script, producing one output",
             "schema:dateCreated": "2024-06-15T14:30:00Z",

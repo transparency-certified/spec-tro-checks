@@ -57,7 +57,7 @@ This candidate is expected to satisfy `Tier 7 - LINKABLE-TRO` at version `trace-
 
 Created with: `Example TRO writer 1.0`
 
-The specification's [Complete Example](https://transparency-certified.github.io/trace-specification/docs/tro-declaration-format#complete-example), copied verbatim on 2026-12-14 from trace-specification 727ec76.
+The specification's [Complete Example](https://transparency-certified.github.io/trace-specification/docs/tro-declaration-format#complete-example), copied verbatim on 2026-12-14 from trace-specification bc55a51.
 
 This candidate is expected to satisfy `Tier 8 - LINKABLE-TRO` at version `trace-main`.
 
