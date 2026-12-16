@@ -2,7 +2,7 @@
     "@context": {
         "rdf":    "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
         "rdfs":   "http://www.w3.org/2000/01/rdf-schema#",
-        "trov":   "https://w3id.org/trace/trov/0.1#",
+        "trov":   "https://w3id.org/trace/trov/0.2#",
         "schema": "https://schema.org/",
         "@base":  "https://transparency-certified.github.io/trace-specification/example-trs/tro/3f2a9c/"
     },
@@ -11,7 +11,7 @@
             "@id": "tro",
             "@type": "trov:TransparentResearchObject",
 
-            "trov:vocabularyVersion": "0.1",
+            "trov:vocabularyVersion": "0.2",
             "trov:signingMechanism": { "@id": "trov:GPGSigning" },
 
             "schema:creator": { "@id": "https://transparency-certified.github.io/trace-specification/example-trs/" },

@@ -2,7 +2,7 @@
 
 This report was written by `tro-checks`, which checks a TRO declaration against the requirements of the TRACE Specification.
 
-The specification's [Complete Example](https://transparency-certified.github.io/trace-specification/docs/tro-declaration-format#complete-example), copied verbatim on 2026-12-14 from trace-specification bc55a51.
+The specification's [Complete Example](https://transparency-certified.github.io/trace-specification/docs/tro-declaration-format#complete-example), copied verbatim on 2026-12-14 from trace-specification 8852cf1.
 
 This candidate is expected to satisfy [`Tier 8 - LINKABLE-TRO`](#tier-8-linkable-tro) at version `trace-main`. The candidate meets every expectation in that tier and in the seven tiers below it.
 
@@ -17,7 +17,7 @@ The sections below give the status of each tier, then the status of each expecta
 <tbody>
 <tr><td>Candidate</td><td nowrap><samp>04-spec-example-2026-12-14.jsonld</samp></td><td></td></tr>
 <tr><td>Created&nbsp;with</td><td><code>Example TRO writer 1.0</code></td><td>the candidate</td></tr>
-<tr><td>Description</td><td>The specification's <a href="https://transparency-certified.github.io/trace-specification/docs/tro-declaration-format#complete-example">Complete Example</a>, copied verbatim on 2026-12-14 from trace-specification bc55a51.</td><td>the candidate manifest</td></tr>
+<tr><td>Description</td><td>The specification's <a href="https://transparency-certified.github.io/trace-specification/docs/tro-declaration-format#complete-example">Complete Example</a>, copied verbatim on 2026-12-14 from trace-specification 8852cf1.</td><td>the candidate manifest</td></tr>
 <tr><td>Target&nbsp;version</td><td><samp>trace&#8209;main</samp></td><td>the candidate manifest</td></tr>
 <tr><td>Target&nbsp;tier</td><td><samp>Tier&nbsp;8&nbsp;&#8209;&nbsp;LINKABLE&#8209;TRO</samp></td><td>the candidate manifest</td></tr>
 </tbody>
