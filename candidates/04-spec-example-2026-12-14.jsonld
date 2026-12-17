@@ -4,7 +4,7 @@
         "rdfs":   "http://www.w3.org/2000/01/rdf-schema#",
         "trov":   "https://w3id.org/trace/trov/0.2#",
         "schema": "https://schema.org/",
-        "@base":  "https://transparency-certified.github.io/trace-specification/example-trs/tro/3f2a9c/"
+        "@base":  "https://transparency-certified.github.io/example-trs/tro/3f2a9c/"
     },
     "@graph": [
         {
@@ -14,21 +14,29 @@
             "trov:vocabularyVersion": "0.2",
             "trov:signingMechanism": { "@id": "trov:GPGSigning" },
 
-            "schema:creator": { "@id": "https://transparency-certified.github.io/trace-specification/example-trs/" },
+            "schema:creator": { "@id": "https://transparency-certified.github.io/example-trs/" },
             "schema:name": "Example analysis TRO",
             "schema:description": "TRO from an analysis reading a data file and a script, producing one output",
             "schema:dateCreated": "2024-06-15T14:30:00Z",
 
             "trov:wasAssembledBy": {
-                "@id": "https://transparency-certified.github.io/trace-specification/example-trs/",
+                "@id": "https://transparency-certified.github.io/example-trs/",
                 "@type": ["trov:TrustedResearchSystem", "schema:Organization"],
                 "schema:name": "Example TRS",
                 "schema:description": "A TRS that enforces Internet isolation",
                 "trov:publicKey": "-----BEGIN PGP PUBLIC KEY BLOCK-----\n...\n-----END PGP PUBLIC KEY BLOCK-----\n",
                 "trov:hasCapability": [
                     {
-                        "@id": "https://transparency-certified.github.io/trace-specification/example-trs/capability/internet-isolation",
+                        "@id": "https://transparency-certified.github.io/example-trs/internet-isolation",
                         "@type": "trov:CanProvideInternetIsolation"
+                    }
+                ],
+                "trov:hasOperatingProcedure": [
+                    {
+                        "@id": "https://transparency-certified.github.io/example-trs/isolated-container-run",
+                        "@type": "trov:OperatingProcedure",
+                        "rdfs:label": "Isolated container run",
+                        "rdfs:comment": "Runs the submitted analysis script in a container without Internet access."
                     }
                 ]
             },
@@ -38,7 +46,7 @@
                 "@type": "schema:SoftwareApplication",
                 "schema:name": "Example TRO writer",
                 "schema:softwareVersion": "1.0",
-                "schema:url": "https://transparency-certified.github.io/trace-specification/example-trs/software/"
+                "schema:url": "https://transparency-certified.github.io/example-trs/software/"
             },
 
             "trov:wasTimestampedBy": {
@@ -145,7 +153,9 @@
                     "@id": "trp/0",
                     "@type": "trov:TrustedResearchPerformance",
                     "rdfs:comment": "Execution of analysis script",
-                    "trov:wasConductedBy": { "@id": "https://transparency-certified.github.io/trace-specification/example-trs/" },
+                    "trov:wasConductedBy": { "@id": "https://transparency-certified.github.io/example-trs/" },
+                    "trov:procedure": { "@id": "https://transparency-certified.github.io/example-trs/isolated-container-run" },
+                    "trov:command": "python scripts/analyze.py",
                     "trov:startedAtTime": "2024-06-15T14:00:00Z",
                     "trov:endedAtTime":   "2024-06-15T14:25:00Z",
                     "trov:accessedArrangement": {
@@ -162,7 +172,7 @@
                         {
                             "@id": "trp/0/attribute/0",
                             "@type": "trov:InternetIsolation",
-                            "trov:warrantedBy": { "@id": "https://transparency-certified.github.io/trace-specification/example-trs/capability/internet-isolation" }
+                            "trov:warrantedBy": { "@id": "https://transparency-certified.github.io/example-trs/internet-isolation" }
                         }
                     ]
                 }
